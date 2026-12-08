@@ -1,19 +1,17 @@
 name: CI
 
-# Automatic push / pull_request triggers are commented out while greatliontech/pcre-go
-# remains private; uncomment them alongside release.yaml's workflow_run trigger when
-# transitioning to public visibility.
 on:
-  # push:
-  #   branches:
-  #     - main
-  # pull_request:
+  push:
+    branches:
+      - main
+  pull_request:
   workflow_dispatch:
 
-# Successive PR pushes supersede (per-ref group); main is keyed per-SHA so every
-# main commit retains its own verdict for release.yaml.
+# Successive PR pushes supersede (per-ref group); main is keyed per-event and
+# per-SHA so manual workflow_dispatch runs never cancel a releasable push run
+# and every main commit retains its own verdict for release.yaml.
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref == 'refs/heads/main' && github.sha || github.ref }}
+  group: ${{ github.workflow }}-${{ github.ref == 'refs/heads/main' && format('{0}-{1}', github.event_name, github.sha) || github.ref }}
   cancel-in-progress: true
 
 permissions:
@@ -44,8 +42,9 @@ jobs:
       race-p: 2
       race-timeout: 15m
       race-job-minutes: 30
-      records: true
-      stipulator-version: v0.78.0
+      # Records verification runs in verify-oracle after task oracle fetches the
+      # pinned PCRE2 10.49 headers needed to type-check verify/internal/pcre2c.
+      records: false
 
   verify-oracle:
     runs-on: ubuntu-24.04
@@ -67,6 +66,21 @@ jobs:
           go mod tidy -diff
           go vet ./...
           go test -race -count=1 -timeout=15m ./...
+      - name: Install stipulator
+        run: go install github.com/greatliontech/stipulator/cmd/stipulator@v0.78.0
+      - name: Compile spec corpus and verify all bindings
+        shell: bash
+        run: |
+          set -euo pipefail
+          stipulator compile
+          stipulator verify --no-test --view bindings > "$RUNNER_TEMP/bindings.txt"
+          bad="$(awk '/REQ-/ && !/ current +resolved /' "$RUNNER_TEMP/bindings.txt")"
+          if [ -n "$bad" ]; then
+            echo "bindings not current and resolved:" >&2
+            printf '%s\n' "$bad" >&2
+            exit 1
+          fi
+          grep -cE ' current +resolved ' "$RUNNER_TEMP/bindings.txt"
 
   cross-os:
     strategy:

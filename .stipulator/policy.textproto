@@ -1,0 +1,26 @@
+# proto-file: proto/stipulator/v1/policy.proto
+# proto-message: stipulator.v1.TestPolicy
+
+invocations {
+  name: "race"
+  timeout {
+    seconds: 7200
+  }
+  go {
+    packages: "./..."
+    race: true
+    args: "-test.timeout=30m"
+  }
+}
+invocations {
+  name: "race:verify"
+  timeout {
+    seconds: 7200
+  }
+  go {
+    module_root: "verify"
+    packages: "./..."
+    race: true
+    args: "-test.timeout=30m"
+  }
+}

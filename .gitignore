@@ -1,0 +1,4 @@
+.bench/
+.profiles/
+/.task/
+/verify/internal/pcre2c/.pcre2/

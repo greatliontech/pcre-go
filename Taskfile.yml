@@ -1,0 +1,285 @@
+version: '3'
+
+vars:
+  PCRE2_REPO: https://github.com/PCRE2Project/pcre2.git
+  PCRE2_TAG: pcre2-10.49
+  PCRE2_COMMIT: 6f9d7c1373262c541324a16a358785b33ef116cf
+  SLJIT_COMMIT: de0259c7aaf36aa40cba8014f3fad3edde9307f9
+  PCRE2C_DIR: verify/internal/pcre2c
+  ORACLE_DIR: verify/internal/pcre2c/.pcre2
+  ORACLE_LIB: verify/internal/pcre2c/.pcre2/build/libpcre2_oracle.a
+  ORACLE_MANIFEST: verify/internal/pcre2c/SHA256SUMS
+  ORACLE_BRIDGE: verify/internal/pcre2c/cgo_bridge.go
+  ORACLE_TOOLCHAIN_STAMP: .task/oracle-toolchain.id
+  VERIFY_ORACLE_TREE_SH: |
+    verify_oracle_tree() {
+      local target_dir="$1"
+      local allow_lib="$2"
+      local manifest="{{.ROOT_DIR}}/{{.ORACLE_MANIFEST}}"
+      test -d "$target_dir/.pcre2"
+      if [ -n "$(find "$target_dir/.pcre2" -type l -print -quit)" ]; then
+        echo "unexpected symlink under $target_dir/.pcre2" >&2
+        return 1
+      fi
+      local want_files got_files
+      want_files="$(awk '
+        NF && $1 !~ /^#/ {
+          if (NF != 2 || $1 !~ /^[0-9a-f]{64}$/ || $2 !~ /^\.pcre2\// || $2 ~ /(^|\/)\.\.(\/|$)/) exit 2
+          if (seen[$2]++) exit 3
+          print $2
+        }
+      ' "$manifest" | LC_ALL=C sort)"
+      test -n "$want_files"
+      if [ "$allow_lib" = "1" ]; then
+        got_files="$(cd "$target_dir" && find .pcre2 -mindepth 1 ! -type d ! -path '.pcre2/build/libpcre2_oracle.a' | LC_ALL=C sort)"
+      else
+        got_files="$(cd "$target_dir" && find .pcre2 -mindepth 1 ! -type d | LC_ALL=C sort)"
+      fi
+      if [ "$got_files" != "$want_files" ]; then
+        echo "oracle file set under $target_dir/.pcre2 does not match $manifest" >&2
+        return 1
+      fi
+      (
+        cd "$target_dir"
+        if command -v sha256sum >/dev/null 2>&1; then
+          sha256sum --quiet -c "$manifest"
+        else
+          shasum -a 256 -s -c "$manifest"
+        fi
+      )
+    }
+
+tasks:
+  oracle:
+    desc: Fetch pinned PCRE2 10.49 sources, verify SHA-256 digests, and build the static reference oracle
+    deps:
+      - oracle:build
+
+  oracle:fetch:
+    desc: Clone pinned PCRE2 10.49 sources and testinput corpus into gitignored verify/internal/pcre2c/.pcre2
+    status:
+      - |
+        set -euo pipefail
+        {{.VERIFY_ORACLE_TREE_SH}}
+        verify_oracle_tree "{{.PCRE2C_DIR}}" 1
+    cmds:
+      - |
+        set -euo pipefail
+        {{.VERIFY_ORACLE_TREE_SH}}
+
+        mkdir -p .task
+        clone_dir="$(mktemp -d "${TMPDIR:-/tmp}/pcre2-clone.XXXXXX")"
+        stage_dir="$(mktemp -d ".task/pcre2-stage.XXXXXX")"
+        trap 'rm -rf "$clone_dir" "$stage_dir"' EXIT
+
+        git clone --depth 1 --branch "{{.PCRE2_TAG}}" --recurse-submodules --shallow-submodules "{{.PCRE2_REPO}}" "$clone_dir/repo"
+
+        got_pcre2="$(git -C "$clone_dir/repo" rev-parse HEAD)"
+        if [ "$got_pcre2" != "{{.PCRE2_COMMIT}}" ]; then
+          echo "unexpected PCRE2 commit for {{.PCRE2_TAG}}: got $got_pcre2, want {{.PCRE2_COMMIT}}" >&2
+          exit 1
+        fi
+
+        got_sljit="$(git -C "$clone_dir/repo/deps/sljit" rev-parse HEAD)"
+        if [ "$got_sljit" != "{{.SLJIT_COMMIT}}" ]; then
+          echo "unexpected sljit commit: got $got_sljit, want {{.SLJIT_COMMIT}}" >&2
+          exit 1
+        fi
+
+        while read -r line || [ -n "$line" ]; do
+          read -r first rel extra <<< "$line" || true
+          case "${first:-}" in ""|\#*) continue ;; esac
+          if [ -n "${extra:-}" ] || [[ ! "$first" =~ ^[0-9a-f]{64}$ ]] || [[ "$rel" != .pcre2/* ]] || [[ "$rel" == *..* ]]; then
+            echo "invalid manifest entry: $line" >&2
+            exit 1
+          fi
+          sub="${rel#.pcre2/}"
+          case "$sub" in
+            src/config.h) src_rel="src/config.h.generic" ;;
+            src/pcre2.h) src_rel="src/pcre2.h.generic" ;;
+            src/pcre2_chartables.c) src_rel="src/pcre2_chartables.c.dist" ;;
+            *) src_rel="$sub" ;;
+          esac
+          mkdir -p "$(dirname "$stage_dir/pcre2c/$rel")"
+          cp "$clone_dir/repo/$src_rel" "$stage_dir/pcre2c/$rel"
+        done < "{{.ORACLE_MANIFEST}}"
+
+        verify_oracle_tree "$stage_dir/pcre2c" 0
+
+        mkdir -p "{{.PCRE2C_DIR}}"
+        if [ -e "{{.ORACLE_DIR}}" ]; then
+          mv "{{.ORACLE_DIR}}" "$stage_dir/old_pcre2"
+        fi
+        mv "$stage_dir/pcre2c/.pcre2" "{{.ORACLE_DIR}}"
+
+  oracle:toolchain:
+    internal: true
+    run: once
+    cmds:
+      - |
+        set -euo pipefail
+        mkdir -p .task
+        cgo_line="$(grep -E '^[[:space:]]*#cgo[[:space:]]+CFLAGS:' "{{.ORACLE_BRIDGE}}")"
+        if [ -z "$cgo_line" ]; then
+          echo "missing #cgo CFLAGS in {{.ORACLE_BRIDGE}}" >&2
+          exit 1
+        fi
+        stamp="$(printf 'CC=%s\nAR=%s\nGOOS=%s\nGOARCH=%s\nCGO_CFLAGS=%s\nBRIDGE=%s\n' \
+          "$(go env CC)" "$(go env AR)" "$(go env GOOS)" "$(go env GOARCH)" "$(go env CGO_CFLAGS)" "$cgo_line")"
+        if [ ! -f "{{.ORACLE_TOOLCHAIN_STAMP}}" ] || [ "$(cat "{{.ORACLE_TOOLCHAIN_STAMP}}")" != "$stamp" ]; then
+          printf '%s\n' "$stamp" > "{{.ORACLE_TOOLCHAIN_STAMP}}"
+        fi
+
+  oracle:build:
+    desc: Compile verified PCRE2 10.49 8-bit C oracle into verify/internal/pcre2c/.pcre2/build/libpcre2_oracle.a
+    deps:
+      - oracle:fetch
+      - oracle:toolchain
+    sources:
+      - Taskfile.yml
+      - "{{.ORACLE_MANIFEST}}"
+      - "{{.ORACLE_BRIDGE}}"
+      - "{{.ORACLE_TOOLCHAIN_STAMP}}"
+      - "{{.ORACLE_DIR}}/src/*.c"
+      - "{{.ORACLE_DIR}}/src/*.h"
+      - "{{.ORACLE_DIR}}/deps/sljit/sljit_src/*.c"
+      - "{{.ORACLE_DIR}}/deps/sljit/sljit_src/*.h"
+      - "{{.ORACLE_DIR}}/deps/sljit/sljit_src/allocator_src/*.c"
+    generates:
+      - "{{.ORACLE_LIB}}"
+    cmds:
+      - |
+        set -euo pipefail
+        {{.VERIFY_ORACLE_TREE_SH}}
+        verify_oracle_tree "{{.PCRE2C_DIR}}" 1
+
+        split_tool() {
+          local raw="$1"
+          if [ -x "$raw" ] || command -v "$raw" >/dev/null 2>&1; then
+            TOOL_CMD=("$raw")
+          else
+            read -r -a TOOL_CMD <<< "$raw"
+          fi
+        }
+
+        cc_raw="$(go env CC)"
+        ar_raw="$(go env AR)"
+        split_tool "${cc_raw:-cc}"
+        cc_cmd=("${TOOL_CMD[@]}")
+        split_tool "${ar_raw:-ar}"
+        ar_cmd=("${TOOL_CMD[@]}")
+
+        goos="$(go env GOOS)"
+        goarch="$(go env GOARCH)"
+        target_flags=()
+        if [ "$goos" != "windows" ]; then
+          target_flags+=(-fPIC -pthread)
+        fi
+        case "$goos/$goarch" in
+          darwin/amd64) target_flags+=(-arch x86_64) ;;
+          darwin/arm64) target_flags+=(-arch arm64) ;;
+          */386) target_flags+=(-m32) ;;
+          linux/amd64|freebsd/amd64|openbsd/amd64|netbsd/amd64|windows/amd64) target_flags+=(-m64) ;;
+        esac
+        cgo_cflags="$(go env CGO_CFLAGS)"
+        if [ -n "$cgo_cflags" ]; then
+          read -r -a extra_cflags <<< "$cgo_cflags"
+          target_flags+=("${extra_cflags[@]}")
+        fi
+
+        cgo_line="$(grep -E '^[[:space:]]*#cgo[[:space:]]+CFLAGS:' "{{.ORACLE_BRIDGE}}")"
+        raw_cflags="${cgo_line#*CFLAGS:}"
+        read -r -a raw_tokens <<< "$raw_cflags"
+        bridge_cflags=()
+        for tok in "${raw_tokens[@]}"; do
+          case "$tok" in
+            -I*) ;;
+            *) bridge_cflags+=("$tok") ;;
+          esac
+        done
+        if [ "${#bridge_cflags[@]}" -eq 0 ]; then
+          echo "empty #cgo CFLAGS in {{.ORACLE_BRIDGE}}" >&2
+          exit 1
+        fi
+
+        obj_dir="$(mktemp -d "${TMPDIR:-/tmp}/pcre2-objs.XXXXXX")"
+        trap 'rm -rf "$obj_dir" "{{.ORACLE_LIB}}.tmp"' EXIT
+
+        objs=()
+        while read -r line || [ -n "$line" ]; do
+          read -r first rel extra <<< "$line" || true
+          case "${first:-}" in ""|\#*) continue ;; esac
+          case "$rel" in
+            .pcre2/src/*.c)
+              src="{{.PCRE2C_DIR}}/$rel"
+              base="$(basename "$rel" .c)"
+              obj="$obj_dir/${base}.o"
+              "${cc_cmd[@]}" "${target_flags[@]}" -I"{{.ORACLE_DIR}}/src" "${bridge_cflags[@]}" -c "$src" -o "$obj"
+              objs+=("$obj")
+              ;;
+          esac
+        done < "{{.ORACLE_MANIFEST}}"
+
+        if [ "${#objs[@]}" -eq 0 ]; then
+          echo "no .pcre2/src/*.c entries found in {{.ORACLE_MANIFEST}}" >&2
+          exit 1
+        fi
+
+        mkdir -p "$(dirname "{{.ORACLE_LIB}}")"
+        rm -f "{{.ORACLE_LIB}}.tmp"
+        "${ar_cmd[@]}" rcs "{{.ORACLE_LIB}}.tmp" "${objs[@]}"
+        mv "{{.ORACLE_LIB}}.tmp" "{{.ORACLE_LIB}}"
+
+  oracle:clean:
+    desc: Remove gitignored verify/internal/pcre2c/.pcre2 directory
+    cmds:
+      - rm -rf "{{.ORACLE_DIR}}" "{{.ORACLE_TOOLCHAIN_STAMP}}"
+
+  gen:ucp:
+    desc: Regenerate internal/ucp/tables_gen.go from pinned PCRE2 10.49 UCD sources
+    deps:
+      - oracle:fetch
+    cmds:
+      - go run ./internal/ucp/gen
+
+  test:
+    desc: Run pure-Go root module tests under -race
+    cmds:
+      - go test -race -count=1 ./...
+
+  test:verify:
+    desc: Run differential verification and oracle conformance suites under -race
+    deps:
+      - oracle
+    dir: verify
+    cmds:
+      - go test -race -count=1 ./...
+
+  test:all:
+    desc: Run both pure-Go root tests and native oracle verification tests
+    cmds:
+      - task: test
+      - task: test:verify
+
+  vet:
+    desc: Run go vet across root and verify modules
+    deps:
+      - oracle
+    cmds:
+      - go vet ./...
+      - cd verify && go vet ./...
+
+  check:
+    desc: Run stipulator contract verification across root and verify modules
+    deps:
+      - oracle
+    cmds:
+      - stipulator check
+
+  bench:verify:
+    desc: Run cross-engine comparison benchmarks (pcre-go vs PCRE2 C, PCRE2 JIT, and Go regexp)
+    deps:
+      - oracle
+    dir: verify
+    cmds:
+      - go test -run='^$' -bench=. -benchmem ./...

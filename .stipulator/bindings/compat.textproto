@@ -1,0 +1,1222 @@
+# proto-file: proto/stipulator/v1/records.proto
+# proto-message: stipulator.v1.BindingSet
+
+bindings {
+  requirement_id: "REQ-compat-target"
+  content_hash: "22ae5f70c99f875faa1e4372aa3f621ba3342856eee286ebc291348af6142ce7"
+  source_hash: "3233d8a9891168df181e149df27c188821543ec2a73866c81488ec23ea609b58"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TargetPCRE2Version"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0a70220f05383286dd5e98db360e9f66eeb171190c9b72c39ce93c5c3864d0a6"
+}
+
+bindings {
+  requirement_id: "REQ-compat-target"
+  content_hash: "22ae5f70c99f875faa1e4372aa3f621ba3342856eee286ebc291348af6142ce7"
+  source_hash: "3233d8a9891168df181e149df27c188821543ec2a73866c81488ec23ea609b58"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TargetUnicodeVersion"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a43254c141d17cd65ffc12f3e20f4b5acd74c3f16c5d5119025009857268c8f3"
+}
+
+bindings {
+  requirement_id: "REQ-compat-target"
+  content_hash: "22ae5f70c99f875faa1e4372aa3f621ba3342856eee286ebc291348af6142ce7"
+  source_hash: "3233d8a9891168df181e149df27c188821543ec2a73866c81488ec23ea609b58"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestTargetMetadataAndPinnedUnicode"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "edcd3ea5a3c3a0799aa4bfebda9ccf85679cde8a80087a5c396b8b3df70510c2"
+}
+
+bindings {
+  requirement_id: "REQ-compat-target"
+  content_hash: "22ae5f70c99f875faa1e4372aa3f621ba3342856eee286ebc291348af6142ce7"
+  source_hash: "3233d8a9891168df181e149df27c188821543ec2a73866c81488ec23ea609b58"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/verify/internal/pcre2c.TestOracleTargetMetadata"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0809d96c589c34644616d82209c8789f5cb3f8ad87e0a09ce44a36c5caaa3e71"
+}
+
+bindings {
+  requirement_id: "REQ-compat-target-update"
+  content_hash: "6b9e93728e49091d3f28fbc6cec7c37f68ff8cf56caaa9badcb1586f5ba32f83"
+  source_hash: "04fabe262fe91e1b65848a7a8b537c2704ea6410b219436fe30b9056c595e3f9"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TargetPCRE2Version"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "0a70220f05383286dd5e98db360e9f66eeb171190c9b72c39ce93c5c3864d0a6"
+}
+
+bindings {
+  requirement_id: "REQ-compat-target-update"
+  content_hash: "6b9e93728e49091d3f28fbc6cec7c37f68ff8cf56caaa9badcb1586f5ba32f83"
+  source_hash: "04fabe262fe91e1b65848a7a8b537c2704ea6410b219436fe30b9056c595e3f9"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TargetUnicodeVersion"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a43254c141d17cd65ffc12f3e20f4b5acd74c3f16c5d5119025009857268c8f3"
+}
+
+bindings {
+  requirement_id: "REQ-compat-target-update"
+  content_hash: "6b9e93728e49091d3f28fbc6cec7c37f68ff8cf56caaa9badcb1586f5ba32f83"
+  source_hash: "04fabe262fe91e1b65848a7a8b537c2704ea6410b219436fe30b9056c595e3f9"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/ucp.Lookup"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "49f9fb24e28129d1ff502c745492fae47ce1aec960d7cb6281a0c66f91d70519"
+}
+
+bindings {
+  requirement_id: "REQ-compat-target-update"
+  content_hash: "6b9e93728e49091d3f28fbc6cec7c37f68ff8cf56caaa9badcb1586f5ba32f83"
+  source_hash: "04fabe262fe91e1b65848a7a8b537c2704ea6410b219436fe30b9056c595e3f9"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestTargetMetadataAndPinnedUnicode"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "edcd3ea5a3c3a0799aa4bfebda9ccf85679cde8a80087a5c396b8b3df70510c2"
+}
+
+bindings {
+  requirement_id: "REQ-compat-target-update"
+  content_hash: "6b9e93728e49091d3f28fbc6cec7c37f68ff8cf56caaa9badcb1586f5ba32f83"
+  source_hash: "04fabe262fe91e1b65848a7a8b537c2704ea6410b219436fe30b9056c595e3f9"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/verify/internal/pcre2c.TestOracleTargetMetadata"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0809d96c589c34644616d82209c8789f5cb3f8ad87e0a09ce44a36c5caaa3e71"
+}
+
+bindings {
+  requirement_id: "REQ-compat-target-update"
+  content_hash: "6b9e93728e49091d3f28fbc6cec7c37f68ff8cf56caaa9badcb1586f5ba32f83"
+  source_hash: "04fabe262fe91e1b65848a7a8b537c2704ea6410b219436fe30b9056c595e3f9"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/verify/internal/pcre2c.TestExhaustiveUCDRecordsMatchCOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c3783e060685f1e08e7fdc6c9906553354de4b3f400fe7d08163d2a8f05818db"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pure-go"
+  content_hash: "68813ab3e6e47fdf9a277e4717a2b2c7c1ea03f515275e5e5e14550edae8cb2a"
+  source_hash: "9aa3254574500d45f5f2fd99344cd9e856006e3178fc2225f82e63b42a288a18"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.DefaultTables"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1d72d5427f6640f43408cd1de8685ec3609c7c4ad7ea2996a40e92b7a2ab7045"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pure-go"
+  content_hash: "68813ab3e6e47fdf9a277e4717a2b2c7c1ea03f515275e5e5e14550edae8cb2a"
+  source_hash: "9aa3254574500d45f5f2fd99344cd9e856006e3178fc2225f82e63b42a288a18"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/ucp.Lookup"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "49f9fb24e28129d1ff502c745492fae47ce1aec960d7cb6281a0c66f91d70519"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pure-go"
+  content_hash: "68813ab3e6e47fdf9a277e4717a2b2c7c1ea03f515275e5e5e14550edae8cb2a"
+  source_hash: "9aa3254574500d45f5f2fd99344cd9e856006e3178fc2225f82e63b42a288a18"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestPureGoNoCgoOrUnsafe"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bbd8c1fe7614e90943b4d92bdfd2ca8fed54bfe3c705645e9967ef1d5391ff41"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pinned-unicode"
+  content_hash: "ea93f81789cf869550977d3e198cf9ee3285603fa00df36c26face13d4696c95"
+  source_hash: "ddd3630d57e135941f52af9aebfce76ead9aef90c1e3c90f1b5c1514c605b5b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/ucp.Lookup"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "49f9fb24e28129d1ff502c745492fae47ce1aec960d7cb6281a0c66f91d70519"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pinned-unicode"
+  content_hash: "ea93f81789cf869550977d3e198cf9ee3285603fa00df36c26face13d4696c95"
+  source_hash: "ddd3630d57e135941f52af9aebfce76ead9aef90c1e3c90f1b5c1514c605b5b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/ucp.OtherCase"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9b78e7d3f0eb353d2ab9e69766cfee7abd967486e5569f7bbd5b1709f330d9b2"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pinned-unicode"
+  content_hash: "ea93f81789cf869550977d3e198cf9ee3285603fa00df36c26face13d4696c95"
+  source_hash: "ddd3630d57e135941f52af9aebfce76ead9aef90c1e3c90f1b5c1514c605b5b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/ucp.HasBoolProp"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f798fdae011af42799197850ab2dacc107e23af64cab8bb9e2b654ddec5290e7"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pinned-unicode"
+  content_hash: "ea93f81789cf869550977d3e198cf9ee3285603fa00df36c26face13d4696c95"
+  source_hash: "ddd3630d57e135941f52af9aebfce76ead9aef90c1e3c90f1b5c1514c605b5b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/ucp.HasScriptX"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e018dfc63defba8715ee3043bb1261c42e657ea32908b791bf10974365c1befd"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pinned-unicode"
+  content_hash: "ea93f81789cf869550977d3e198cf9ee3285603fa00df36c26face13d4696c95"
+  source_hash: "ddd3630d57e135941f52af9aebfce76ead9aef90c1e3c90f1b5c1514c605b5b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/ucp.ResolveProperty"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b66423c40d3ef8656a821d00967a3f64591850e68d79d9ccd51a8e612e586de9"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pinned-unicode"
+  content_hash: "ea93f81789cf869550977d3e198cf9ee3285603fa00df36c26face13d4696c95"
+  source_hash: "ddd3630d57e135941f52af9aebfce76ead9aef90c1e3c90f1b5c1514c605b5b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/ucp.TestUnicodeVersion"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3674f40e4ba1106da2bb16ac9a0b32dcc039d357c8359fc05a14903ba814b98e"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pinned-unicode"
+  content_hash: "ea93f81789cf869550977d3e198cf9ee3285603fa00df36c26face13d4696c95"
+  source_hash: "ddd3630d57e135941f52af9aebfce76ead9aef90c1e3c90f1b5c1514c605b5b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/ucp.TestLookupAndOtherCase"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c0a22e80196844b867629ccb113ccc171db25543e6425574690662fb5b1e6274"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pinned-unicode"
+  content_hash: "ea93f81789cf869550977d3e198cf9ee3285603fa00df36c26face13d4696c95"
+  source_hash: "ddd3630d57e135941f52af9aebfce76ead9aef90c1e3c90f1b5c1514c605b5b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/ucp.TestHasBoolPropAndScriptX"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "2dab912e0b0772b6fad9c3f281e3ac187d55f89b546c5db577e2e9947b3810ad"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pinned-unicode"
+  content_hash: "ea93f81789cf869550977d3e198cf9ee3285603fa00df36c26face13d4696c95"
+  source_hash: "ddd3630d57e135941f52af9aebfce76ead9aef90c1e3c90f1b5c1514c605b5b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/ucp.TestResolveProperty"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "01d4eb931f461528bbdce5e11bed7d9da20cc2974750da15e57ac3cdc4f8feae"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pinned-unicode"
+  content_hash: "ea93f81789cf869550977d3e198cf9ee3285603fa00df36c26face13d4696c95"
+  source_hash: "ddd3630d57e135941f52af9aebfce76ead9aef90c1e3c90f1b5c1514c605b5b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/ucp.MatchProperty"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "af1fdf336a6aa8c0ea6193e7a56d0c23bea50d80d4c746faedba7b5b0cff27f4"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pinned-unicode"
+  content_hash: "ea93f81789cf869550977d3e198cf9ee3285603fa00df36c26face13d4696c95"
+  source_hash: "ddd3630d57e135941f52af9aebfce76ead9aef90c1e3c90f1b5c1514c605b5b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/ucp.MatchExtUni"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7275e02f1209b7d27bcdb3b83ed19a46e3b6c3a833fe024b8325b3b2717a5de9"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pinned-unicode"
+  content_hash: "ea93f81789cf869550977d3e198cf9ee3285603fa00df36c26face13d4696c95"
+  source_hash: "ddd3630d57e135941f52af9aebfce76ead9aef90c1e3c90f1b5c1514c605b5b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/ucp.CheckScriptRun"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "66e5a3d344201a72bce5f467e58fc4b73cc23cbbc577084289cf91c3773c92ef"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pinned-unicode"
+  content_hash: "ea93f81789cf869550977d3e198cf9ee3285603fa00df36c26face13d4696c95"
+  source_hash: "ddd3630d57e135941f52af9aebfce76ead9aef90c1e3c90f1b5c1514c605b5b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/ucp.TestMatchPropertyAndHelpers"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f40ffadd91c7b6bbc6d719839c5483478031b240a0389f93e498284bba9c38f9"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pinned-unicode"
+  content_hash: "ea93f81789cf869550977d3e198cf9ee3285603fa00df36c26face13d4696c95"
+  source_hash: "ddd3630d57e135941f52af9aebfce76ead9aef90c1e3c90f1b5c1514c605b5b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/ucp.TestMatchExtUniAndCheckScriptRun"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "18ec10badbc25acdcbaeb596f38bb94436242049e70270f7df80adc9080019ff"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pinned-unicode"
+  content_hash: "ea93f81789cf869550977d3e198cf9ee3285603fa00df36c26face13d4696c95"
+  source_hash: "ddd3630d57e135941f52af9aebfce76ead9aef90c1e3c90f1b5c1514c605b5b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestUnicodeUCPExtUniAndScriptRuns"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "124d3f5934057c80ccb7edc6ea2cb6af06de620a408a1fb12e7c29ab7054c8d3"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pinned-unicode"
+  content_hash: "ea93f81789cf869550977d3e198cf9ee3285603fa00df36c26face13d4696c95"
+  source_hash: "ddd3630d57e135941f52af9aebfce76ead9aef90c1e3c90f1b5c1514c605b5b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/verify/internal/pcre2c.TestExhaustiveUCDRecordsMatchCOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "c3783e060685f1e08e7fdc6c9906553354de4b3f400fe7d08163d2a8f05818db"
+}
+
+bindings {
+  requirement_id: "REQ-compat-default-tables"
+  content_hash: "3e14e89959bc110b9cfeef0ac9ae7857e489ea4ed1a6a334d8d23d99dfff6b3e"
+  source_hash: "3e18e22daedcf0fecb48332c52a890a7436ba069637b9567ddacee4bc0de016e"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.DefaultTables"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1d72d5427f6640f43408cd1de8685ec3609c7c4ad7ea2996a40e92b7a2ab7045"
+}
+
+bindings {
+  requirement_id: "REQ-compat-default-tables"
+  content_hash: "3e14e89959bc110b9cfeef0ac9ae7857e489ea4ed1a6a334d8d23d99dfff6b3e"
+  source_hash: "3e18e22daedcf0fecb48332c52a890a7436ba069637b9567ddacee4bc0de016e"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.DefaultTableSpec"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "84c4acdf16a22d7419fdde9a6bebbd37a7432fbb6a3307fa32424016da69e7e0"
+}
+
+bindings {
+  requirement_id: "REQ-compat-default-tables"
+  content_hash: "3e14e89959bc110b9cfeef0ac9ae7857e489ea4ed1a6a334d8d23d99dfff6b3e"
+  source_hash: "3e18e22daedcf0fecb48332c52a890a7436ba069637b9567ddacee4bc0de016e"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/tablebin.Encode"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b80a969193f9c1acde6b7e70de516c4aaa79d1802cbf90e7f4f65b4c15c4a8c6"
+}
+
+bindings {
+  requirement_id: "REQ-compat-default-tables"
+  content_hash: "3e14e89959bc110b9cfeef0ac9ae7857e489ea4ed1a6a334d8d23d99dfff6b3e"
+  source_hash: "3e18e22daedcf0fecb48332c52a890a7436ba069637b9567ddacee4bc0de016e"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.Tables.IsAlpha"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "6e62daa3682af14918c8f96a49b2ffc1695ec9ffffdaa2f83a782e393ab4475b"
+}
+
+bindings {
+  requirement_id: "REQ-compat-default-tables"
+  content_hash: "3e14e89959bc110b9cfeef0ac9ae7857e489ea4ed1a6a334d8d23d99dfff6b3e"
+  source_hash: "3e18e22daedcf0fecb48332c52a890a7436ba069637b9567ddacee4bc0de016e"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.Tables.IsAlnum"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "376fa936d4e2c8b237f9d6dfa9545b891634d4cfbae07bcdc964bf8c166abc25"
+}
+
+bindings {
+  requirement_id: "REQ-compat-default-tables"
+  content_hash: "3e14e89959bc110b9cfeef0ac9ae7857e489ea4ed1a6a334d8d23d99dfff6b3e"
+  source_hash: "3e18e22daedcf0fecb48332c52a890a7436ba069637b9567ddacee4bc0de016e"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.Tables.IsBlank"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a9f9258ee2367114531d9c847e69a5071c0acee70268ae7c83662e2d560af4af"
+}
+
+bindings {
+  requirement_id: "REQ-compat-default-tables"
+  content_hash: "3e14e89959bc110b9cfeef0ac9ae7857e489ea4ed1a6a334d8d23d99dfff6b3e"
+  source_hash: "3e18e22daedcf0fecb48332c52a890a7436ba069637b9567ddacee4bc0de016e"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.Tables.IsASCII"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "d5124ca17729433011d897824f2f3acd31ed7898cc6a5234c84b9e27d8527604"
+}
+
+bindings {
+  requirement_id: "REQ-compat-default-tables"
+  content_hash: "3e14e89959bc110b9cfeef0ac9ae7857e489ea4ed1a6a334d8d23d99dfff6b3e"
+  source_hash: "3e18e22daedcf0fecb48332c52a890a7436ba069637b9567ddacee4bc0de016e"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestDefaultTablesAndDerivedClasses"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d33c785f0bd3f7b846de149b63a20cb472e34bb5138b017599746b4ac7facba9"
+}
+
+bindings {
+  requirement_id: "REQ-compat-default-tables"
+  content_hash: "3e14e89959bc110b9cfeef0ac9ae7857e489ea4ed1a6a334d8d23d99dfff6b3e"
+  source_hash: "3e18e22daedcf0fecb48332c52a890a7436ba069637b9567ddacee4bc0de016e"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/verify/internal/pcre2c.TestDefaultTablesMatchCOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "bf0dab209da1b8d10e76b0ee4184e474f5f2cfb9bdd71fbf7b481e66cbb0ed67"
+}
+
+bindings {
+  requirement_id: "REQ-compat-custom-tables"
+  content_hash: "0db0e968d103e6e44357af1d34604895306ff7e858daf6ba1ff063986e0b9279"
+  source_hash: "260466d243343bf36ec218ca5ad9d6b353273a48c48fed5368394ad09197928c"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.NewTables"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9318bc1c0612ef97211b993f41fe04fd7a7eb08ae3dbfa6718eae1ddcf4dacac"
+}
+
+bindings {
+  requirement_id: "REQ-compat-custom-tables"
+  content_hash: "0db0e968d103e6e44357af1d34604895306ff7e858daf6ba1ff063986e0b9279"
+  source_hash: "260466d243343bf36ec218ca5ad9d6b353273a48c48fed5368394ad09197928c"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TableSpec"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "1572299399fb7c7d8048c03a14cace20398244fdb773e7c339e1066e52f2e5c8"
+}
+
+bindings {
+  requirement_id: "REQ-compat-custom-tables"
+  content_hash: "0db0e968d103e6e44357af1d34604895306ff7e858daf6ba1ff063986e0b9279"
+  source_hash: "260466d243343bf36ec218ca5ad9d6b353273a48c48fed5368394ad09197928c"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.CharProps"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "cd7de5115beaec8d1812c73613787dce190e226bf1599bd1b605f6bbd6fd54af"
+}
+
+bindings {
+  requirement_id: "REQ-compat-custom-tables"
+  content_hash: "0db0e968d103e6e44357af1d34604895306ff7e858daf6ba1ff063986e0b9279"
+  source_hash: "260466d243343bf36ec218ca5ad9d6b353273a48c48fed5368394ad09197928c"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.Tables.Props"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "fe0bbe350a338592ba1d6727cf552e96172b27a37681d5d89b27b11f94020ee8"
+}
+
+bindings {
+  requirement_id: "REQ-compat-custom-tables"
+  content_hash: "0db0e968d103e6e44357af1d34604895306ff7e858daf6ba1ff063986e0b9279"
+  source_hash: "260466d243343bf36ec218ca5ad9d6b353273a48c48fed5368394ad09197928c"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/tablebin.Encode"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b80a969193f9c1acde6b7e70de516c4aaa79d1802cbf90e7f4f65b4c15c4a8c6"
+}
+
+bindings {
+  requirement_id: "REQ-compat-custom-tables"
+  content_hash: "0db0e968d103e6e44357af1d34604895306ff7e858daf6ba1ff063986e0b9279"
+  source_hash: "260466d243343bf36ec218ca5ad9d6b353273a48c48fed5368394ad09197928c"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.ConfigError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "90de61d1bbd24032eca17069adc421a8ed5160f609d4f155f571476e5c770847"
+}
+
+bindings {
+  requirement_id: "REQ-compat-custom-tables"
+  content_hash: "0db0e968d103e6e44357af1d34604895306ff7e858daf6ba1ff063986e0b9279"
+  source_hash: "260466d243343bf36ec218ca5ad9d6b353273a48c48fed5368394ad09197928c"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestCustomTablesAndValidation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f9f85eded59f6dc3429c09d67781f6cffb7eb5b640045be7f9d0860133d59e1a"
+}
+
+bindings {
+  requirement_id: "REQ-compat-custom-tables"
+  content_hash: "0db0e968d103e6e44357af1d34604895306ff7e858daf6ba1ff063986e0b9279"
+  source_hash: "260466d243343bf36ec218ca5ad9d6b353273a48c48fed5368394ad09197928c"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/verify/internal/pcre2c.TestCustomTablesInCOracle"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9c533561aeffa2697518bffbc8346667d7dc9eefabf1a642652f822e2f2d95cb"
+}
+
+bindings {
+  requirement_id: "REQ-compat-tables-immutable"
+  content_hash: "b9235a18f1c9abe0c9ce0cd4b4879370451496bfc94cc1421110c6d82099bf9a"
+  source_hash: "4eabd1e919904af41cccebb3f689b92b6e0ee169dce51cbf3be81840908af0b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.NewTables"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "9318bc1c0612ef97211b993f41fe04fd7a7eb08ae3dbfa6718eae1ddcf4dacac"
+}
+
+bindings {
+  requirement_id: "REQ-compat-tables-immutable"
+  content_hash: "b9235a18f1c9abe0c9ce0cd4b4879370451496bfc94cc1421110c6d82099bf9a"
+  source_hash: "4eabd1e919904af41cccebb3f689b92b6e0ee169dce51cbf3be81840908af0b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.Tables.Spec"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a3d1909686b8f9abc97b10a1816a2afb0b962beb8ee92e77d78774c7a893eb36"
+}
+
+bindings {
+  requirement_id: "REQ-compat-tables-immutable"
+  content_hash: "b9235a18f1c9abe0c9ce0cd4b4879370451496bfc94cc1421110c6d82099bf9a"
+  source_hash: "4eabd1e919904af41cccebb3f689b92b6e0ee169dce51cbf3be81840908af0b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/tablebin.Encode"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "b80a969193f9c1acde6b7e70de516c4aaa79d1802cbf90e7f4f65b4c15c4a8c6"
+}
+
+bindings {
+  requirement_id: "REQ-compat-tables-immutable"
+  content_hash: "b9235a18f1c9abe0c9ce0cd4b4879370451496bfc94cc1421110c6d82099bf9a"
+  source_hash: "4eabd1e919904af41cccebb3f689b92b6e0ee169dce51cbf3be81840908af0b7"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestTablesImmutabilityAndConcurrency"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "77bf487df680541275770a2c1424e7eb9f5696c1e081c836bbf60b515f94ab61"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pure-go"
+  content_hash: "68813ab3e6e47fdf9a277e4717a2b2c7c1ea03f515275e5e5e14550edae8cb2a"
+  source_hash: "9aa3254574500d45f5f2fd99344cd9e856006e3178fc2225f82e63b42a288a18"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/verify/internal/pcre2c.TestModuleIsolation"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "e1be1771b18f30954fec9e23b5a991e553f8a5a4ccbff59f71b7ea424f1d3a6f"
+}
+
+bindings {
+  requirement_id: "REQ-compat-target"
+  content_hash: "22ae5f70c99f875faa1e4372aa3f621ba3342856eee286ebc291348af6142ce7"
+  source_hash: "3233d8a9891168df181e149df27c188821543ec2a73866c81488ec23ea609b58"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestSubroutineCaptureGroupArguments"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "49f8019f882b43f4a740c272710616de6823574711a6a34db316cdfbab941793"
+}
+
+bindings {
+  requirement_id: "REQ-compat-byte-default"
+  content_hash: "24f990ec7de12fabd522cbdd368ba8a89e1cf072c366ebb6501144b830c94cab"
+  source_hash: "2e54267015bb114fffa4f5701c53488fa87adf81e49cc0b7601365cddc53ec45"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.Compile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "104253dea0e551982fb3c6d341fb7061b9a958465460719cd164ecb3846ca13c"
+}
+
+bindings {
+  requirement_id: "REQ-compat-byte-default"
+  content_hash: "24f990ec7de12fabd522cbdd368ba8a89e1cf072c366ebb6501144b830c94cab"
+  source_hash: "2e54267015bb114fffa4f5701c53488fa87adf81e49cc0b7601365cddc53ec45"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.CompileBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e85e6c3a10c6202c2c84b3fe2b30bb88cc0fc7257ae945979709ee34927bb015"
+}
+
+bindings {
+  requirement_id: "REQ-compat-byte-default"
+  content_hash: "24f990ec7de12fabd522cbdd368ba8a89e1cf072c366ebb6501144b830c94cab"
+  source_hash: "2e54267015bb114fffa4f5701c53488fa87adf81e49cc0b7601365cddc53ec45"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestByteDefaultAndUTFActivation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "024b11f04aeae9c73e3379013a48d0dc62a6f4df3e95712508d91114330111ce"
+}
+
+bindings {
+  requirement_id: "REQ-compat-utf-ucp-orthogonality"
+  content_hash: "1d70da15e9434bc077ddb3ff2f79294d12f3623c6a3a735055567d8f3076e2d4"
+  source_hash: "fbec71048e8ce6a7f7f937fcc603d6252c0a889cc01fb13b3996c290e4121e80"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.Compile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "104253dea0e551982fb3c6d341fb7061b9a958465460719cd164ecb3846ca13c"
+}
+
+bindings {
+  requirement_id: "REQ-compat-utf-ucp-orthogonality"
+  content_hash: "1d70da15e9434bc077ddb3ff2f79294d12f3623c6a3a735055567d8f3076e2d4"
+  source_hash: "fbec71048e8ce6a7f7f937fcc603d6252c0a889cc01fb13b3996c290e4121e80"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.CompileBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e85e6c3a10c6202c2c84b3fe2b30bb88cc0fc7257ae945979709ee34927bb015"
+}
+
+bindings {
+  requirement_id: "REQ-compat-utf-ucp-orthogonality"
+  content_hash: "1d70da15e9434bc077ddb3ff2f79294d12f3623c6a3a735055567d8f3076e2d4"
+  source_hash: "fbec71048e8ce6a7f7f937fcc603d6252c0a889cc01fb13b3996c290e4121e80"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestUTFUCPOrthogonality"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "505ca821c60f3f5e2108af79219c1711ca200edcbb9ae9210026d810315c7d7f"
+}
+
+bindings {
+  requirement_id: "REQ-compat-nul-bytes"
+  content_hash: "38bbd3a886829451d83eb9965b91611d0205c217804b6a6e821932ef909015a0"
+  source_hash: "5b7babb0a539d4f6318d9d53d830fb3c6cb034e6fd52b91ff1bb0219c9f830f1"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.Compile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "104253dea0e551982fb3c6d341fb7061b9a958465460719cd164ecb3846ca13c"
+}
+
+bindings {
+  requirement_id: "REQ-compat-nul-bytes"
+  content_hash: "38bbd3a886829451d83eb9965b91611d0205c217804b6a6e821932ef909015a0"
+  source_hash: "5b7babb0a539d4f6318d9d53d830fb3c6cb034e6fd52b91ff1bb0219c9f830f1"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.CompileBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e85e6c3a10c6202c2c84b3fe2b30bb88cc0fc7257ae945979709ee34927bb015"
+}
+
+bindings {
+  requirement_id: "REQ-compat-nul-bytes"
+  content_hash: "38bbd3a886829451d83eb9965b91611d0205c217804b6a6e821932ef909015a0"
+  source_hash: "5b7babb0a539d4f6318d9d53d830fb3c6cb034e6fd52b91ff1bb0219c9f830f1"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.Pattern.Find"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "12f3825249680e2b260dda619a9fc685c518070dbdff29d0702d81aa3de43d18"
+}
+
+bindings {
+  requirement_id: "REQ-compat-nul-bytes"
+  content_hash: "38bbd3a886829451d83eb9965b91611d0205c217804b6a6e821932ef909015a0"
+  source_hash: "5b7babb0a539d4f6318d9d53d830fb3c6cb034e6fd52b91ff1bb0219c9f830f1"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.Pattern.FindBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "df199c5e15d4da40badee5acc8502f5a036fc4c1ff12e68acccc5332a143247a"
+}
+
+bindings {
+  requirement_id: "REQ-compat-nul-bytes"
+  content_hash: "38bbd3a886829451d83eb9965b91611d0205c217804b6a6e821932ef909015a0"
+  source_hash: "5b7babb0a539d4f6318d9d53d830fb3c6cb034e6fd52b91ff1bb0219c9f830f1"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestEmbeddedNULBytes"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "559a0ba4650186230c6b7945fbe1a0d12852624100d66ce1b166de2d282d677a"
+}
+
+bindings {
+  requirement_id: "REQ-compat-newline-defaults"
+  content_hash: "d0732b7348c0564c2654031705948ed743ec08ec41173302fa23e44e4caa900e"
+  source_hash: "9be528382c9ad2c26f79cf5b489b5e1b3bb5cba531d6f0300b1b8b450fddb4c9"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.Compile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "104253dea0e551982fb3c6d341fb7061b9a958465460719cd164ecb3846ca13c"
+}
+
+bindings {
+  requirement_id: "REQ-compat-newline-defaults"
+  content_hash: "d0732b7348c0564c2654031705948ed743ec08ec41173302fa23e44e4caa900e"
+  source_hash: "9be528382c9ad2c26f79cf5b489b5e1b3bb5cba531d6f0300b1b8b450fddb4c9"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.Pattern.EffectiveNewline"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "3e6449e1edf745935f616326c4d2be4bc1f63639c42d9f6a475acb488e126d45"
+}
+
+bindings {
+  requirement_id: "REQ-compat-newline-defaults"
+  content_hash: "d0732b7348c0564c2654031705948ed743ec08ec41173302fa23e44e4caa900e"
+  source_hash: "9be528382c9ad2c26f79cf5b489b5e1b3bb5cba531d6f0300b1b8b450fddb4c9"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.Pattern.EffectiveBSR"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "a09ef8e4723dcd7cbf2d6391af5ad19111e69b561d7377e54d8890ba394f4e17"
+}
+
+bindings {
+  requirement_id: "REQ-compat-newline-defaults"
+  content_hash: "d0732b7348c0564c2654031705948ed743ec08ec41173302fa23e44e4caa900e"
+  source_hash: "9be528382c9ad2c26f79cf5b489b5e1b3bb5cba531d6f0300b1b8b450fddb4c9"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestNewlineAndBSRConventions"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5d70d60837828d528c7e9ed068bc31f5dcc5c00d67008cc8546f1ad51d636f8c"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.CompileError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "31b76595397ecf699d28ba9087edd93fc9f620f305f4c83f6933cc585c1af7eb"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.LimitError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "f96e100957d06a365e9e575b6c9166930001877c39b5e3047bed6ee28311f308"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.ConfigError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "90de61d1bbd24032eca17069adc421a8ed5160f609d4f155f571476e5c770847"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.CalloutError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "7b7eda8d16b6aac018a161753d31e7df30b7b30d6ef756dcf3d5aafd20c2114f"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.PatternRuntimeError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "133000ab1f8547074608a045687cd7d6f58e93249d5d87f8f77041ff5b4736c7"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.ReplacementError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "aa6296304439f5d286de29f300099004650724189c3c4447594dc091dfdbe67b"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.MatchSpanError"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "8f472c753953079c219bef08c5339ab51b9d3041e4427df5a59604777cc96021"
+}
+
+bindings {
+  requirement_id: "REQ-compat-compile-error-precedence"
+  content_hash: "0895a624435dbdbbca67c18b370bd7c1ce0c4802c031eaa37aa9af83603595a6"
+  source_hash: "ed2d1f679bf7de03c480b9d3fb70f301c2279fb04353b37f67e40abd133b6e1d"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.Compile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "104253dea0e551982fb3c6d341fb7061b9a958465460719cd164ecb3846ca13c"
+}
+
+bindings {
+  requirement_id: "REQ-compat-compile-error-precedence"
+  content_hash: "0895a624435dbdbbca67c18b370bd7c1ce0c4802c031eaa37aa9af83603595a6"
+  source_hash: "ed2d1f679bf7de03c480b9d3fb70f301c2279fb04353b37f67e40abd133b6e1d"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.CompileBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e85e6c3a10c6202c2c84b3fe2b30bb88cc0fc7257ae945979709ee34927bb015"
+}
+
+bindings {
+  requirement_id: "REQ-compat-compile-error-precedence"
+  content_hash: "0895a624435dbdbbca67c18b370bd7c1ce0c4802c031eaa37aa9af83603595a6"
+  source_hash: "ed2d1f679bf7de03c480b9d3fb70f301c2279fb04353b37f67e40abd133b6e1d"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestCompileErrorPrecedenceAndMultiFault"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "cf0687401b59d25cfb4f046d47edfff13237adeddb66ef650d6c696822eb9d3d"
+}
+
+bindings {
+  requirement_id: "REQ-compat-compile-error-precedence"
+  content_hash: "0895a624435dbdbbca67c18b370bd7c1ce0c4802c031eaa37aa9af83603595a6"
+  source_hash: "ed2d1f679bf7de03c480b9d3fb70f301c2279fb04353b37f67e40abd133b6e1d"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestRecursionSubroutinesAndDefine"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "22ed6b9cbadba1f852161feb6d0b64f45fd801548bafd96c0a7963d9e6bec03a"
+}
+
+bindings {
+  requirement_id: "REQ-compat-compile-error-precedence"
+  content_hash: "0895a624435dbdbbca67c18b370bd7c1ce0c4802c031eaa37aa9af83603595a6"
+  source_hash: "ed2d1f679bf7de03c480b9d3fb70f301c2279fb04353b37f67e40abd133b6e1d"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestConditionalGroups"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "fdef4ff1c28b6f078957682aaf6d384994f300d1940ae253588b192a888ad48d"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestRuntimePatternErrors"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "39db8c50c05839d2bfb940ed43d1ac88adf29115b9b605d077289cb349850927"
+  clause_label: "pattern-runtime-error"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestStructuredErrorTaxonomy"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "758a8cf6de0642172779ca03689aca4adc0c56c329679c23a2095515eedc9407"
+  clause_label: "compile-error"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestStructuredErrorTaxonomy"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "758a8cf6de0642172779ca03689aca4adc0c56c329679c23a2095515eedc9407"
+  clause_label: "limit-error"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestStructuredErrorTaxonomy"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "758a8cf6de0642172779ca03689aca4adc0c56c329679c23a2095515eedc9407"
+  clause_label: "config-error"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestStructuredErrorTaxonomy"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "758a8cf6de0642172779ca03689aca4adc0c56c329679c23a2095515eedc9407"
+  clause_label: "callout-error"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestStructuredErrorTaxonomy"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "758a8cf6de0642172779ca03689aca4adc0c56c329679c23a2095515eedc9407"
+  clause_label: "pattern-runtime-error"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestStructuredErrorTaxonomy"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "758a8cf6de0642172779ca03689aca4adc0c56c329679c23a2095515eedc9407"
+  clause_label: "replacement-error"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestStructuredErrorTaxonomy"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "758a8cf6de0642172779ca03689aca4adc0c56c329679c23a2095515eedc9407"
+  clause_label: "match-span-error"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/verify/internal/pcre2c.TestErrorTaxonomyStructure"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "50bb87265a91ebb9eaefed1d57814b77e7f08e5c47ee2284660e5f7c9b55cbc9"
+  clause_label: "compile-error"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/verify/internal/pcre2c.TestErrorTaxonomyStructure"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "50bb87265a91ebb9eaefed1d57814b77e7f08e5c47ee2284660e5f7c9b55cbc9"
+  clause_label: "limit-error"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/verify/internal/pcre2c.TestErrorTaxonomyStructure"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "50bb87265a91ebb9eaefed1d57814b77e7f08e5c47ee2284660e5f7c9b55cbc9"
+  clause_label: "config-error"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/verify/internal/pcre2c.TestErrorTaxonomyStructure"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "50bb87265a91ebb9eaefed1d57814b77e7f08e5c47ee2284660e5f7c9b55cbc9"
+  clause_label: "callout-error"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/verify/internal/pcre2c.TestErrorTaxonomyStructure"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "50bb87265a91ebb9eaefed1d57814b77e7f08e5c47ee2284660e5f7c9b55cbc9"
+  clause_label: "pattern-runtime-error"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/verify/internal/pcre2c.TestErrorTaxonomyStructure"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "50bb87265a91ebb9eaefed1d57814b77e7f08e5c47ee2284660e5f7c9b55cbc9"
+  clause_label: "replacement-error"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/verify/internal/pcre2c.TestErrorTaxonomyStructure"
+  role: BINDING_ROLE_PROVES
+  shape_hash: "50bb87265a91ebb9eaefed1d57814b77e7f08e5c47ee2284660e5f7c9b55cbc9"
+  clause_label: "match-span-error"
+}
+
+bindings {
+  requirement_id: "REQ-compat-utf8-validation"
+  content_hash: "64ab009a3930ffcbaf3f5275f37da0032b472ef770dbf104cc98d278c5c9b833"
+  source_hash: "41c0fd5cbc218b4fb562492db6fe01a1f9f6799e3b8ba86232b6c8f9f5811315"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.Compile"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "104253dea0e551982fb3c6d341fb7061b9a958465460719cd164ecb3846ca13c"
+}
+
+bindings {
+  requirement_id: "REQ-compat-utf8-validation"
+  content_hash: "64ab009a3930ffcbaf3f5275f37da0032b472ef770dbf104cc98d278c5c9b833"
+  source_hash: "41c0fd5cbc218b4fb562492db6fe01a1f9f6799e3b8ba86232b6c8f9f5811315"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.CompileBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "e85e6c3a10c6202c2c84b3fe2b30bb88cc0fc7257ae945979709ee34927bb015"
+}
+
+bindings {
+  requirement_id: "REQ-compat-utf8-validation"
+  content_hash: "64ab009a3930ffcbaf3f5275f37da0032b472ef770dbf104cc98d278c5c9b833"
+  source_hash: "41c0fd5cbc218b4fb562492db6fe01a1f9f6799e3b8ba86232b6c8f9f5811315"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.Pattern.MatchesBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "4d82a4d39ea837edcc5d371e0f2ab26f17c14cc4bbe4ee10d1ed8d2afa4d4be5"
+}
+
+bindings {
+  requirement_id: "REQ-compat-utf8-validation"
+  content_hash: "64ab009a3930ffcbaf3f5275f37da0032b472ef770dbf104cc98d278c5c9b833"
+  source_hash: "41c0fd5cbc218b4fb562492db6fe01a1f9f6799e3b8ba86232b6c8f9f5811315"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.Pattern.FindBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "df199c5e15d4da40badee5acc8502f5a036fc4c1ff12e68acccc5332a143247a"
+}
+
+bindings {
+  requirement_id: "REQ-compat-utf8-validation"
+  content_hash: "64ab009a3930ffcbaf3f5275f37da0032b472ef770dbf104cc98d278c5c9b833"
+  source_hash: "41c0fd5cbc218b4fb562492db6fe01a1f9f6799e3b8ba86232b6c8f9f5811315"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.Pattern.SubstituteBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "78e340be6aa2ed1d8cd474fb067bb77aa32035ea7131eb3a40499ea6a5cf046c"
+}
+
+bindings {
+  requirement_id: "REQ-compat-utf8-validation"
+  content_hash: "64ab009a3930ffcbaf3f5275f37da0032b472ef770dbf104cc98d278c5c9b833"
+  source_hash: "41c0fd5cbc218b4fb562492db6fe01a1f9f6799e3b8ba86232b6c8f9f5811315"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.Pattern.ExpandBytes"
+  role: BINDING_ROLE_IMPLEMENTS
+  shape_hash: "54de9a64506299abc79d7b15886d5a5e33a362253982c2f6d001ec4d393166b9"
+}
+
+bindings {
+  requirement_id: "REQ-compat-utf8-validation"
+  content_hash: "64ab009a3930ffcbaf3f5275f37da0032b472ef770dbf104cc98d278c5c9b833"
+  source_hash: "41c0fd5cbc218b4fb562492db6fe01a1f9f6799e3b8ba86232b6c8f9f5811315"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestUTF8ValidationAndNoUTFCheck"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "d1164e7c4fc97e67839427cb52cedd4d127a29d2dcf17f6aaca0315e16062039"
+}
+
+bindings {
+  requirement_id: "REQ-compat-utf8-validation"
+  content_hash: "64ab009a3930ffcbaf3f5275f37da0032b472ef770dbf104cc98d278c5c9b833"
+  source_hash: "41c0fd5cbc218b4fb562492db6fe01a1f9f6799e3b8ba86232b6c8f9f5811315"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestMatchInvalidUTFAndSubstituteCallout"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5befbfa9ca8160ee7b7d5d24631efec7696199c727904e5ce334c0bfa8075783"
+}
+
+bindings {
+  requirement_id: "REQ-compat-utf-ucp-orthogonality"
+  content_hash: "1d70da15e9434bc077ddb3ff2f79294d12f3623c6a3a735055567d8f3076e2d4"
+  source_hash: "fbec71048e8ce6a7f7f937fcc603d6252c0a889cc01fb13b3996c290e4121e80"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestSubstituteUTFReplacementNameGrammar"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "07824b3baa67051e0665edf35d2e7fc78447a62f41d4d9bfaa449851606f3bba"
+}
+
+bindings {
+  requirement_id: "REQ-compat-compile-error-precedence"
+  content_hash: "0895a624435dbdbbca67c18b370bd7c1ce0c4802c031eaa37aa9af83603595a6"
+  source_hash: "ed2d1f679bf7de03c480b9d3fb70f301c2279fb04353b37f67e40abd133b6e1d"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestCompilerDiagnosticLocationsAndPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0a7b22ad6a9c754cab48cfeb33faffec6c017ba2923dfe29e13b10f4c732d3e7"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestCompilerDiagnosticLocationsAndPrecedence"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "0a7b22ad6a9c754cab48cfeb33faffec6c017ba2923dfe29e13b10f4c732d3e7"
+  clause_label: "compile-error"
+}
+
+bindings {
+  requirement_id: "REQ-compat-target"
+  content_hash: "22ae5f70c99f875faa1e4372aa3f621ba3342856eee286ebc291348af6142ce7"
+  source_hash: "3233d8a9891168df181e149df27c188821543ec2a73866c81488ec23ea609b58"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/verify.TestApprovedNativeCompatibilityExceptions"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "a06d02f5135067ce0bdc5dda35b8788b9dd00ecde8be071409a12183925f2439"
+}
+
+bindings {
+  requirement_id: "REQ-compat-target"
+  content_hash: "22ae5f70c99f875faa1e4372aa3f621ba3342856eee286ebc291348af6142ce7"
+  source_hash: "3233d8a9891168df181e149df27c188821543ec2a73866c81488ec23ea609b58"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/verify.TestStartOptimizeCasePartnerCompatibilityException"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "941e0de75a77b0149aa138a914e68bab50e988d3a831002fab6514e3731a0b00"
+}
+
+bindings {
+  requirement_id: "REQ-compat-target"
+  content_hash: "22ae5f70c99f875faa1e4372aa3f621ba3342856eee286ebc291348af6142ce7"
+  source_hash: "3233d8a9891168df181e149df27c188821543ec2a73866c81488ec23ea609b58"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestScanSubstringNotEOLRestoration"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "167b19af330683f331127ca69c7e5644e06ffbeabca4b378ed102fd0283af30f"
+}
+
+bindings {
+  requirement_id: "REQ-compat-target"
+  content_hash: "22ae5f70c99f875faa1e4372aa3f621ba3342856eee286ebc291348af6142ce7"
+  source_hash: "3233d8a9891168df181e149df27c188821543ec2a73866c81488ec23ea609b58"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/verify.TestScanSubstringNotEOLCompatibilityException"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9d904c3a737edb458a1e6314deeb797ccf5620fa8eea36bfa332ecdff888b9a8"
+}
+
+bindings {
+  requirement_id: "REQ-compat-target"
+  content_hash: "22ae5f70c99f875faa1e4372aa3f621ba3342856eee286ebc291348af6142ce7"
+  source_hash: "3233d8a9891168df181e149df27c188821543ec2a73866c81488ec23ea609b58"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestQuantifiedAlwaysFalseConditionalIgnored"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "34ed00224931f09af23f687ea009cae6fd94ec91e9fb17430982985aee81a181"
+}
+
+bindings {
+  requirement_id: "REQ-compat-pure-go"
+  content_hash: "68813ab3e6e47fdf9a277e4717a2b2c7c1ea03f515275e5e5e14550edae8cb2a"
+  source_hash: "9aa3254574500d45f5f2fd99344cd9e856006e3178fc2225f82e63b42a288a18"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/verify/internal/pcre2c.TestExportedPackageSurfaceAllowlist"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "3d000dbd4e3e569d82718855b7da23226c1d8a58b76fd0d58fe6cda75219f2ff"
+}
+
+bindings {
+  requirement_id: "REQ-compat-custom-tables"
+  content_hash: "0db0e968d103e6e44357af1d34604895306ff7e858daf6ba1ff063986e0b9279"
+  source_hash: "260466d243343bf36ec218ca5ad9d6b353273a48c48fed5368394ad09197928c"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestZeroValueTablesRejectedAndPredicates"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "5062c01fd2145f9bc677a72dfe9699066d12f9c5c8a4d90a2714c6b65884f5be"
+}
+
+bindings {
+  requirement_id: "REQ-compat-custom-tables"
+  content_hash: "0db0e968d103e6e44357af1d34604895306ff7e858daf6ba1ff063986e0b9279"
+  source_hash: "260466d243343bf36ec218ca5ad9d6b353273a48c48fed5368394ad09197928c"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestConfigInternalMaskBijection"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "03b5c4c9c426e7ad48c9d672a975bbb43a3f2447cbda76422c148474fca67eb8"
+}
+
+bindings {
+  requirement_id: "REQ-compat-utf8-validation"
+  content_hash: "64ab009a3930ffcbaf3f5275f37da0032b472ef770dbf104cc98d278c5c9b833"
+  source_hash: "41c0fd5cbc218b4fb562492db6fe01a1f9f6799e3b8ba86232b6c8f9f5811315"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestSubstituteFuncUTF8Validation"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "f870b9a58e5a428aa2cbc3728ec04fe68cf99f0e9e1a052ec4771253bfd09604"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestTypedNilStructuredErrorsAndEnumStrings"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8a4d3333361ca2df8b188bc070a3a525ff3a39bca430197e91eb67fcc53f30d8"
+  clause_label: "compile-error"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestCalloutActionEncodingAndZeroAbortNormalization"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "8ec86b9a073d873cb8ee3d31b557d8ac69a5bd47d00354ec56d0e299a365e388"
+  clause_label: "callout-error"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestOptionErrorMessagesReferenceExportedFields"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9aad1a937518f3ff4618d0e5a2c2de256c248371d39f2ec3612916dd53869243"
+  clause_label: "compile-error"
+}
+
+bindings {
+  requirement_id: "REQ-compat-error-taxonomy"
+  content_hash: "b1557c39dff48f62914cecf1e0f582f28f95540bcecd41beacf362079de998ba"
+  source_hash: "fa0dc78edc187b6b77726ed873643e42ad304e718984275df0225a8bbc3b36c4"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go.TestOptionErrorMessagesReferenceExportedFields"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "9aad1a937518f3ff4618d0e5a2c2de256c248371d39f2ec3612916dd53869243"
+  clause_label: "replacement-error"
+}
+
+bindings {
+  requirement_id: "REQ-compat-default-tables"
+  content_hash: "3e14e89959bc110b9cfeef0ac9ae7857e489ea4ed1a6a334d8d23d99dfff6b3e"
+  source_hash: "3e18e22daedcf0fecb48332c52a890a7436ba069637b9567ddacee4bc0de016e"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/tablebin.TestEncodeDefaultAndCustomTables"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "dcb08311feca4c2aba82a8cd8551a549eac91f5f295286d38eff559af89b7038"
+}
+
+bindings {
+  requirement_id: "REQ-compat-custom-tables"
+  content_hash: "0db0e968d103e6e44357af1d34604895306ff7e858daf6ba1ff063986e0b9279"
+  source_hash: "260466d243343bf36ec218ca5ad9d6b353273a48c48fed5368394ad09197928c"
+  backend: "go"
+  symbol: "github.com/greatliontech/pcre-go/internal/tablebin.TestEncodeDefaultAndCustomTables"
+  role: BINDING_ROLE_TESTS
+  shape_hash: "dcb08311feca4c2aba82a8cd8551a549eac91f5f295286d38eff559af89b7038"
+}
